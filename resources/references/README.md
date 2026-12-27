@@ -1,64 +1,77 @@
 
-# Study Materials
+# Technical References
 
-A collection of educational resources, study guides, revision material, laboratory exercises, and supplementary learning content related to computer science and communication networks.
+A curated collection of official documentation, technical standards, specifications, research publications, manuals, and external resources used throughout my networking projects and studies.
 
-This section supports both academic studies and independent technical development.
+This section serves as a central reference library for reliable technical information and authoritative documentation.
 
-## Contents
+## Reference Categories
 
-### Academic Material
-- Lecture summaries
-- Course notes
-- Revision guides
-- Assignment preparation
-- Practical laboratory exercises
+### Standards & Protocol Specifications
+- RFC publications
+- IEEE networking standards
+- IETF documentation
+- Internet protocol specifications
+- Ethernet and wireless networking standards
 
-### Networking Study Material
-- Routing and switching exercises
-- Subnetting practice
-- Network protocol study guides
-- Network design exercises
-- Troubleshooting scenarios
+### Network Vendor Documentation
+- Cisco technical documentation
+- Juniper technical documentation
+- MikroTik documentation
+- Network equipment configuration guides
+
+### Operating Systems & Infrastructure
+- Linux networking documentation
+- Ubuntu Server documentation
+- Windows Server documentation
+- Virtualisation documentation
 
 ### Programming & Automation
-- Python learning resources
-- C# learning resources
-- Programming exercises
-- Network automation tutorials
-- API development and integration exercises
+- Python documentation
+- C# and .NET documentation
+- Ansible documentation
+- Network automation frameworks
+- REST API specifications
 
-### Professional Development
-- Networking certification preparation
-- Technical learning roadmaps
-- Practical skill development
-- Cloud networking learning resources
+### Cloud Networking
+- AWS networking documentation
+- Microsoft Azure networking documentation
+- Google Cloud networking documentation
+- Cloud architecture references
+
+### Network Security
+- NIST publications
+- Security configuration guidelines
+- Firewall documentation
+- Network security standards
 
 ## Organisation
 
-Study material should be organised by subject, course, or learning objective.
+References should be grouped by subject or publishing organisation.
 
 Example:
 
 ```text
-study-material/
+references/
 ├── README.md
-├── academic/
-├── networking/
-├── programming/
-├── network-automation/
-├── certifications/
-└── professional-development/
+├── standards-and-rfcs/
+├── vendor-documentation/
+├── linux-and-systems/
+├── programming-and-automation/
+├── cloud-networking/
+└── network-security/
 ```
 
-## Documentation Principles
+## Reference Guidelines
 
-- Organise material by subject and topic.
-- Include source information for external material.
-- Distinguish personal summaries from original publications.
-- Keep learning resources relevant and up to date.
-- Respect copyright and licensing restrictions.
+- Prioritise official documentation and recognised standards bodies.
+- Include the original source URL.
+- Record the publisher or organisation.
+- Include publication or revision dates where relevant.
+- Avoid redistributing copyrighted documents without permission.
+- Verify that references are still current before relying on them.
 
 ---
 
-*Purpose: Supporting structured academic learning and continuous professional development.*
+*Purpose: Maintaining a reliable technical reference library for research, implementation, and troubleshooting.*
+
