@@ -1,5 +1,5 @@
 
-# Networking Engineering Portfolio
+# Network Engineering Portfolio
 
 > A practical portfolio of networking projects, infrastructure designs, simulations, experiments, and automation tools.
 
